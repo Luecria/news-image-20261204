@@ -1,0 +1,314 @@
+{
+  "date": "Friday, 4 December 2026",
+  "leads": [
+    {
+      "claim": false,
+      "deck": "Market value falls below $2 trillion; bitcoin hits a two-year low near $52,000.",
+      "headline": "Bitcoin plunges as AI encryption warnings wipe $200bn off crypto",
+      "kicker": "NEW YORK",
+      "source": "Reuters"
+    },
+    {
+      "claim": false,
+      "deck": "Chip boss apologises for affair as lawmakers probe smuggling and security.",
+      "headline": "Nvidia chief Huang grilled by Senate over China spy claims",
+      "kicker": "WASHINGTON",
+      "source": "BBC"
+    },
+    {
+      "claim": false,
+      "deck": "Zelenskyy presses allies for interceptors after days of deadly strikes.",
+      "headline": "Russian strike on Kyiv shopping mall kills four as attacks intensify",
+      "kicker": "KYIV",
+      "source": "Reuters"
+    }
+  ],
+  "sections": [
+    {
+      "name": "NORTH AMERICA",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "US Supreme Court divided over bans on assault-style rifles",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "White House says Trump has issued 63 pardons and commutations",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Trump signs permitting bill to speed development despite green concerns",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "US jobless claims fall to 57-1/2-year low before payrolls report",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "US Muslim groups report bomb threats against North Carolina mosques",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Trump secures 300th judge appointment before Democrats take Senate",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Vance lays out early 2028 pitch, signalling a path beyond Trump",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Carney admits Canada will miss climate targets as Bill C-39 passes",
+          "source": "BBC"
+        }
+      ]
+    },
+    {
+      "name": "EUROPE",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Sánchez resigns as Socialist Party leader, hailing 'a new beginning'",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "UK net migration falls to lowest level since 1997",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Britain bans smart glasses from parliament",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Masked French police attack protesters outside high school",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Fifty-vehicle pile-up in northern Italy leaves several injured",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Germany's Taiwan ties are not up to China, top diplomat says",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "UK court finds eight activists guilty over Israel-linked firm break-in",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Norway drops Nobel Peace Prize chair in unprecedented move",
+          "source": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "name": "MIDDLE EAST",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Eisenkot's push to form Israeli government leaves Bennett isolated",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Five hundred international troops to deploy to Gaza within two months",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Boy drowns as floods swamp Gaza; hospitals face fuel crisis",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "UN chief condemns drone strike on humanitarian site in Sudan",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Sudan welcomes UAE withdrawal from Quad group mediating its war",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "UAE close to $800m BrahMos missile deal with India",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Gulf energy giants head overseas to hedge Iran war risks",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Protesters block Beirut roads after Hezbollah case referred to court",
+          "source": "Reuters"
+        }
+      ]
+    },
+    {
+      "name": "AFRICA",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Ethiopia approves shift to presidential system; Abiy to become president",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "At least 20 killed in intercommunal fighting in central South Sudan",
+          "source": "EEPA"
+        },
+        {
+          "claim": false,
+          "headline": "UNHCR donors pledge record $1.587bn for 2027 appeal",
+          "source": "UNHCR"
+        },
+        {
+          "claim": false,
+          "headline": "Gambia votes on 5 December as migrants hope next president creates jobs",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "South Africa mine deaths reach five-year high",
+          "source": "Juba Global"
+        },
+        {
+          "claim": false,
+          "headline": "Kenya's Kakuma camp overcrowded as food rations run thin",
+          "source": "UNHCR"
+        },
+        {
+          "claim": false,
+          "headline": "Ghana's Tema-Mpakadan freight railway begins operations",
+          "source": "Juba Global"
+        },
+        {
+          "claim": false,
+          "headline": "Namibia eliminates trachoma as a public health problem",
+          "source": "WHO"
+        }
+      ]
+    },
+    {
+      "name": "LATIN AMERICA",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Venezuelan opposition figure González returns from exile",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Paraguay begins second refunds round after banking scandal",
+          "source": "France 24"
+        },
+        {
+          "claim": false,
+          "headline": "Illicit groups expand reach across Brazilian Amazon, report finds",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Mercosur summit opens amid Brazil-Argentina tensions",
+          "source": "OneTurn"
+        },
+        {
+          "claim": false,
+          "headline": "Record storm floods Tijuana and Southern California",
+          "source": "Guardian"
+        }
+      ]
+    },
+    {
+      "name": "ASIA-PACIFIC",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "China stages combat-readiness air patrols in East China Sea",
+          "source": "Clash Report"
+        },
+        {
+          "claim": false,
+          "headline": "Japan stays alert after China cites provocations for air patrols",
+          "source": "BusinessWorld"
+        },
+        {
+          "claim": false,
+          "headline": "India's parliament approves landmark bills to expand legislatures",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "China proposes rules to stop people falling in love with robots",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Woolworths misled shoppers with fake discounts, court rules",
+          "source": "BBC"
+        },
+        {
+          "claim": true,
+          "headline": "UN says some 80 civilians killed in Myanmar airstrikes since 26 November",
+          "source": "UN"
+        },
+        {
+          "claim": false,
+          "headline": "Taiwan minister warns China could 'try something big' after 2028 vote",
+          "source": "Geopolitiki"
+        },
+        {
+          "claim": false,
+          "headline": "Australia's Wedgetail surveillance fleet reaches full capability",
+          "source": "Geopolitiki"
+        },
+        {
+          "claim": false,
+          "headline": "Japan, Philippines and Australia deepen defence ties as China objects",
+          "source": "Philippine DND"
+        }
+      ]
+    },
+    {
+      "name": "WORLD",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Billionaires hit record high; wealth nears $20tn, UBS says",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Musk pledges two SpaceX shares for every US child in $18bn giveaway",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Vatican finds 'many' nuns and friars abused by superiors, report says",
+          "source": "Al Jazeera"
+        }
+      ]
+    }
+  ],
+  "title": "THE WORLD"
+}
