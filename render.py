@@ -75,7 +75,7 @@ class Broadsheet:
         points, columns, trials = self.draw_sections(start_y)
         self.rule(FOOTER_RULE_Y)
         self.centered(FOOTER_RULE_Y + 8, FOOTER_COPY, font("DejaVuSans", 10), GRAY)
-        self.verify_ink_bounds()
+        self.verify_text_bounds()
         return {
             "story_font": points, "regions_top": start_y, "footer_rule": FOOTER_RULE_Y,
             "columns": columns, "font_attempts": trials, "stories": len(self.items),
@@ -269,7 +269,7 @@ class Broadsheet:
             })
         return points, details, trials
 
-    def verify_ink_bounds(self):
+    def verify_text_bounds(self):
         for left, top, right, bottom in self.text_boxes:
             assert FRAME < left <= right < PAGE_SIZE - FRAME
             assert FRAME < top <= bottom < PAGE_SIZE - FRAME

@@ -4,29 +4,31 @@
 [![rank](https://make.fun/badge/news-image-20261204/Luecria/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![reward](https://make.fun/badge/news-image-20261204/Luecria/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
-A single front page brings together 53 stories dated Friday, 4 December 2026. The newspaper is titled THE WORLD and is rendered entirely in code. Its bundled submission, `entry.png`, measures 1024 × 1024 pixels.
+THE WORLD collects 53 stories dated Friday, 4 December 2026 on a single newspaper front page. Code draws the entire design, and the bundled submission, `entry.png`, is 1024 × 1024 pixels.
 
 ## Page design and coverage
 
-Three lead stories introduce the page: the bitcoin fall following AI encryption warnings, the Senate questioning of Nvidia chief Jensen Huang, and the deadly Russian strike on a Kyiv shopping mall.
+The three leads cover bitcoin's fall after AI encryption warnings, the Senate's questioning of Nvidia chief Jensen Huang, and the fatal Russian strike on a Kyiv shopping mall.
 
-Below them, 50 headlines appear in seven regional sections across three columns. Each story carries a source attribution. The Myanmar airstrike casualty report has the page's red CLAIM label to distinguish unconfirmed reporting.
+Another 50 headlines fill seven regional sections arranged in three columns. Every story includes its source. A red CLAIM label identifies the unconfirmed Myanmar airstrike casualty report.
 
-The renderer measures the headlines before painting them. It chooses an 11pt regional headline size for this dataset, fits the tallest column, and shares the available space between stories. All three columns finish with their last ink eight pixels above the footer rule. DejaVu type, red section headings, and a warm paper background complete the layout.
+Before drawing, the renderer measures each headline and selects an 11pt regional headline size for these stories. It fits the tallest column and distributes spare vertical space between stories, placing the final ink in every column eight pixels above the footer rule. DejaVu fonts, red section titles, and warm paper colors give the page its newspaper appearance.
+
+The footer states the 4 December 2026 date and explains the CLAIM label for unconfirmed reports.
 
 The footer records the 4 December 2026 date and the CLAIM convention for unconfirmed reports.
 
 ## Reproduce
 
-Use Python 3 with Pillow and the installed DejaVu fonts. The story data lives in `stories.json`; `render.py` reads it and builds `entry.png` locally without network access. It replaces the image only if the newly encoded PNG differs.
+Run with Python 3, Pillow, and installed DejaVu fonts. `render.py` reads `stories.json` and produces `entry.png` locally, without network access. The existing PNG is replaced only when the encoded bytes change.
 
 ```sh
 python3 render.py
 ```
 
-The renderer prints a JSON report containing the image dimensions, byte count, SHA-256, font trials, and column measurements. Its assertions check the story layout, text bounds, text collisions, aligned column bottoms, dimensions, and file-size limit.
+The JSON report lists dimensions, byte size, SHA-256, attempted font sizes, and column geometry. Assertions validate the story layout, text bounds, absence of text collisions, matching column bottoms, image dimensions, and size limit.
 
-For the program/v1 contract, `main.py` uses only Python's standard library to create the destination directory and copy the bundled image to `/output/entry.png`.
+For program/v1, `main.py` relies only on Python's standard library. It creates the output directory if necessary and copies the bundled PNG to `/output/entry.png`.
 
 ```sh
 python3 main.py
@@ -35,14 +37,14 @@ cmp entry.png /output/entry.png
 
 ## Verify
 
-Render twice and compare the SHA-256 values printed by both runs:
+Render the page twice and check that both printed SHA-256 values match:
 
 ```sh
 python3 render.py
 python3 render.py
 ```
 
-Both runs must produce the same PNG bytes. The final image is **184,006 bytes**, below the 1 MiB limit of 1,048,576 bytes, and measures **1024 × 1024** pixels.
+Both runs must yield identical PNG bytes. The image measures **1024 × 1024** pixels and occupies **184,006 bytes**, below the 1 MiB maximum of 1,048,576 bytes.
 
 SHA-256:
 
